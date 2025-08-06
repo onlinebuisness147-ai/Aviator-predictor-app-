@@ -1,0 +1,39 @@
+<!8 html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aviator Predictor App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Aviator Predictor App</h1>
+    </header>
+    <main>
+        <section id="predictions">
+            <h2>Real-Time Predictions</h2>
+            <p id="prediction-output"></p>
+        </section>
+        <section id="historical-data">
+            <h2>Historical Data</h2>
+            <table id="data-table">
+                <thead>
+                    <tr>
+                        <th>Round</th>
+                        <th>Multiplier</th>
+                    </tr>
+                </thead>
+                <tbody id="data-body">
+                    <!-- Historical data will be populated here -->
+                </tbody>
+            </table>
+        </section>
+        <section id="betting-insights">
+            <h2>Betting Insights</h2>
+            <p id="insights-output"></p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
